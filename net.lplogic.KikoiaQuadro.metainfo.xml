@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>net.lplogic.KikoiaQuadro</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+
+  <name>Kikoia Interactive Board</name>
+  <name xml:lang="pt">Kikoia Quadro Interativo</name>
+  <summary>Educational whiteboard, OCR documents, games, and accessible email</summary>
+  <summary xml:lang="pt">Quadro educativo, documentos com OCR, jogos e correio acessível</summary>
+
+  <developer id="net.lplogic">
+    <name>Luís Patrício</name>
+  </developer>
+
+  <description>
+    <p>
+      Kikoia Interactive Board is an accessible educational workspace designed
+      for children and students. It works standalone or integrated with the
+      Kikoia adaptive virtual keyboard.
+    </p>
+    <p xml:lang="pt">
+      O Kikoia Quadro Interativo é um ambiente educativo acessível pensado para
+      crianças e estudantes. Funciona de forma independente ou integrado com o
+      teclado virtual adaptativo Kikoia.
+    </p>
+    <p>Key features:</p>
+    <p xml:lang="pt">Principais funcionalidades:</p>
+    <ul>
+      <li>Accessible drawing board with pens, shapes, stamps, layers, text, and Openverse open-licensed image search</li>
+      <li xml:lang="pt">Quadro de desenho acessível com caneta, formas, carimbos, camadas, texto e pesquisa de imagens abertas Openverse</li>
+      <li>School document editor with offline OCR and supervised Exam Mode</li>
+      <li xml:lang="pt">Editor de documentos escolares com OCR offline e Modo Exame supervisionado</li>
+      <li>Catalog of 43 educational and motor-skill games, including native Kikoia games and on-demand verified downloads</li>
+      <li xml:lang="pt">Catálogo com 43 jogos educativos e motores, incluindo jogos nativos Kikoia e transferências verificadas por SHA-256</li>
+      <li>Accessible 3-pane email client (IMAP/POP3/SMTP and OAuth) with read-aloud and parental supervision rules</li>
+      <li xml:lang="pt">Cliente de correio acessível em 3 painéis (IMAP/POP3/SMTP e OAuth) com leitura em voz alta e regras de supervisão</li>
+      <li>Synchronized light/dark themes and 4 languages (Portuguese, English, Spanish, French) with Kikoia Keyboard</li>
+      <li xml:lang="pt">Temas claro/escuro e 4 idiomas (português, inglês, espanhol, francês) sincronizados com o Teclado Kikoia</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">net.lplogic.KikoiaQuadro.desktop</launchable>
+
+  <url type="homepage">https://www.lplogic.net</url>
+  <url type="bugtracker">https://github.com/sacrus/Kikoia-Project-Board/issues</url>
+  <url type="vcs-browser">https://github.com/sacrus/Kikoia-Project-Board</url>
+
+  <categories>
+    <category>Education</category>
+    <category>Graphics</category>
+    <category>Accessibility</category>
+  </categories>
+
+  <keywords>
+    <keyword>whiteboard</keyword>
+    <keyword>drawing</keyword>
+    <keyword>education</keyword>
+    <keyword>accessibility</keyword>
+    <keyword>ocr</keyword>
+    <keyword>games</keyword>
+    <keyword xml:lang="pt">quadro</keyword>
+    <keyword xml:lang="pt">educativo</keyword>
+  </keywords>
+
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-chat">moderate</content_attribute>
+  </content_rating>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Kikoia Interactive Board main workspace</caption>
+      <caption xml:lang="pt">Ambiente principal do Kikoia Quadro Interativo</caption>
+      <image>https://raw.githubusercontent.com/sacrus/Kikoia-Project/main/Screenshots/Quadroinicial.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>School document editor with offline OCR</caption>
+      <caption xml:lang="pt">Editor de documentos escolares com OCR offline</caption>
+      <image>https://raw.githubusercontent.com/sacrus/Kikoia-Project/main/Screenshots/QuadroDocs.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Educational games catalog</caption>
+      <caption xml:lang="pt">Catálogo de jogos educativos</caption>
+      <image>https://raw.githubusercontent.com/sacrus/Kikoia-Project/main/Screenshots/QuadroJogos.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Accessible email client</caption>
+      <caption xml:lang="pt">Cliente de correio eletrónico acessível</caption>
+      <image>https://raw.githubusercontent.com/sacrus/Kikoia-Project/main/Screenshots/QuadroEmail.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Board settings and tools</caption>
+      <caption xml:lang="pt">Definições e ferramentas do Quadro</caption>
+      <image>https://raw.githubusercontent.com/sacrus/Kikoia-Project/main/Screenshots/QuadroDef.jpg</image>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="1.0.0" date="2026-11-30">
+      <description>
+        <p>Initial Linux release of Kikoia Interactive Board.</p>
+        <p xml:lang="pt">Primeira versão Linux do Kikoia Quadro Interativo.</p>
+      </description>
+    </release>
+  </releases>
+</component>

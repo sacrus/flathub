@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Application
+Name=Kikoia Interactive Board
+Name[pt]=Kikoia Quadro Interativo
+Name[es]=Kikoia Pizarra Interactiva
+Name[fr]=Kikoia Tableau Interactif
+GenericName=Educational Interactive Whiteboard
+GenericName[pt]=Quadro Interativo Educativo
+GenericName[es]=Pizarra Interactiva Educativa
+GenericName[fr]=Tableau Interactif Éducatif
+Comment=Interactive drawing board, school document editor with offline OCR, educational games, and accessible email
+Comment[pt]=Quadro interativo, documentos escolares com OCR offline, jogos educativos e correio acessível
+Comment[es]=Pizarra interactiva, documentos escolares con OCR sin conexión, juegos educativos y correo accesible
+Comment[fr]=Tableau interactif, documents scolaires avec OCR hors ligne, jeux éducatifs et messagerie accessible
+Exec=kikoia-quadro
+Icon=net.lplogic.KikoiaQuadro
+Terminal=false
+Categories=Education;Graphics;Accessibility;
+Keywords=whiteboard;drawing;education;accessibility;ocr;games;quadro;educativo;
+StartupWMClass=KikoiaQuadro
