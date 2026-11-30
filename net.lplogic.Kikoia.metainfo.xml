@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>net.lplogic.Kikoia</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+
+  <name>Kikoia</name>
+  <summary>Adaptive virtual keyboard with voice and remote control</summary>
+  <summary xml:lang="pt">Teclado virtual adaptativo com voz e controlo remoto</summary>
+
+  <developer id="net.lplogic">
+    <name>Luís Patrício</name>
+  </developer>
+
+  <description>
+    <p>
+      Kikoia is an accessible virtual keyboard designed for children and adults
+      with motor difficulties. It offers click-based typing, offline word
+      suggestions, speech synthesis and dictation, customizable layouts, and
+      remote control from an Android phone.
+    </p>
+    <p xml:lang="pt">
+      O Kikoia é um teclado virtual acessível pensado para crianças e adultos
+      com dificuldades motoras. Oferece escrita por clique, sugestões de
+      palavras offline, síntese e ditado de voz, layouts configuráveis e
+      controlo remoto a partir de um telemóvel Android.
+    </p>
+    <p>Key features:</p>
+    <p xml:lang="pt">Principais funcionalidades:</p>
+    <ul>
+      <li>Visual drag-and-drop keyboard layout editor with ready-made templates (QWERTY, numeric, minimal, vowels, alphabet)</li>
+      <li xml:lang="pt">Editor visual de teclados com arrastar e largar e modelos prontos (QWERTY, numérico, mínimo, vogais, abecedário)</li>
+      <li>Offline word prediction in Portuguese, English, Spanish, and French</li>
+      <li xml:lang="pt">Sugestões de palavras offline em português, inglês, espanhol e francês</li>
+      <li>Offline speech synthesis (Piper) and voice dictation (Vosk) with on-demand voice model downloads</li>
+      <li xml:lang="pt">Síntese de voz (Piper) e ditado (Vosk) offline, com transferência de modelos a pedido</li>
+      <li>Remote control via Bluetooth or Wi-Fi from the Kikoia Android companion app</li>
+      <li xml:lang="pt">Controlo remoto por Bluetooth ou Wi-Fi através da aplicação Android Kikoia</li>
+      <li>Supervisor mode to protect layouts, themes, and settings with a PIN</li>
+      <li xml:lang="pt">Modo supervisão para proteger layouts, temas e definições com código</li>
+      <li>Synchronized light/dark themes and interface language with Kikoia Interactive Board</li>
+      <li xml:lang="pt">Temas claro/escuro e idioma sincronizados com o Kikoia Quadro Interativo</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">net.lplogic.Kikoia.desktop</launchable>
+
+  <url type="homepage">https://www.lplogic.net</url>
+  <url type="bugtracker">https://github.com/sacrus/Kikoia-Project/issues</url>
+  <url type="vcs-browser">https://github.com/sacrus/Kikoia-Project</url>
+
+  <categories>
+    <category>Utility</category>
+    <category>Accessibility</category>
+    <category>Education</category>
+  </categories>
+
+  <keywords>
+    <keyword>keyboard</keyword>
+    <keyword>accessibility</keyword>
+    <keyword>assistive</keyword>
+    <keyword>speech</keyword>
+    <keyword>dictation</keyword>
+    <keyword xml:lang="pt">teclado</keyword>
+    <keyword xml:lang="pt">acessibilidade</keyword>
+  </keywords>
+
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+
+  <content_rating type="oars-1.1" />
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Kikoia adaptive virtual keyboard</caption>
+      <caption xml:lang="pt">Teclado virtual adaptativo Kikoia</caption>
+      <image>https://raw.githubusercontent.com/sacrus/Kikoia-Project/main/Screenshots/teclado.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Visual keyboard layout editor</caption>
+      <caption xml:lang="pt">Editor visual de layouts de teclado</caption>
+      <image>https://raw.githubusercontent.com/sacrus/Kikoia-Project/main/Screenshots/keyedit.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Visual settings menu</caption>
+      <caption xml:lang="pt">Menu visual de definições</caption>
+      <image>https://raw.githubusercontent.com/sacrus/Kikoia-Project/main/Screenshots/def.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>AI-assisted keyboard creation</caption>
+      <caption xml:lang="pt">Criação de teclados com IA</caption>
+      <image>https://raw.githubusercontent.com/sacrus/Kikoia-Project/main/Screenshots/AIkeyboard.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Bluetooth pairing with Android companion app</caption>
+      <caption xml:lang="pt">Emparelhamento Bluetooth com a aplicação Android</caption>
+      <image>https://raw.githubusercontent.com/sacrus/Kikoia-Project/main/Screenshots/bluetoothpair.jpg</image>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="1.0.0" date="2026-11-30">
+      <description>
+        <p>Initial Linux release of Kikoia adaptive virtual keyboard.</p>
+        <p xml:lang="pt">Primeira versão Linux do teclado virtual adaptativo Kikoia.</p>
+      </description>
+    </release>
+  </releases>
+</component>

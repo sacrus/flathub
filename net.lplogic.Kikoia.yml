@@ -1,0 +1,49 @@
+app-id: net.lplogic.Kikoia
+runtime: org.freedesktop.Platform
+runtime-version: '26.08'
+sdk: org.freedesktop.Sdk
+command: kikoia
+
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  # Necessário para acesso a /dev/uinput (teclado virtual) e aceleração gráfica (já inclui dri)
+  - --device=all
+  - --socket=pulseaudio
+  - --share=network
+  # Controlo remoto por Bluetooth (BlueZ SPP)
+  - --system-talk-name=org.bluez
+  # Ícone na bandeja do sistema
+  - --talk-name=org.kde.StatusNotifierWatcher
+  # Sincronização de tema e idioma com o Kikoia Quadro Interativo
+  - --filesystem=xdg-data/Kikoia:create
+
+modules:
+  - name: kikoia
+    buildsystem: simple
+    build-commands:
+      - mkdir -p /app/lib/kikoia /app/bin
+      - cp -a Kikoia/. /app/lib/kikoia/
+      - |
+        cat <<'EOF' > /app/bin/kikoia
+        #!/bin/sh
+        exec /app/lib/kikoia/Kikoia "$@"
+        EOF
+      - chmod 755 /app/bin/kikoia
+      - install -Dm644 net.lplogic.Kikoia.desktop /app/share/applications/net.lplogic.Kikoia.desktop
+      - install -Dm644 net.lplogic.Kikoia.metainfo.xml /app/share/metainfo/net.lplogic.Kikoia.metainfo.xml
+      - install -Dm644 net.lplogic.Kikoia.png /app/share/icons/hicolor/256x256/apps/net.lplogic.Kikoia.png
+    sources:
+      - type: archive
+        url: https://github.com/sacrus/Kikoia-Project/releases/download/v1.0.0/Kikoia-1.0.0-Linux-x86_64.tar.gz
+        sha256: 87d7003bc9e3a329fcb1ad4b2ef6026e8c2490a214bf5bf34eb8b56aaf02c581
+        strip-components: 0
+        only-arches:
+          - x86_64
+      - type: file
+        path: net.lplogic.Kikoia.desktop
+      - type: file
+        path: net.lplogic.Kikoia.metainfo.xml
+      - type: file
+        path: net.lplogic.Kikoia.png

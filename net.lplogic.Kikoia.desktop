@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=Kikoia
+GenericName=Adaptive Virtual Keyboard
+GenericName[pt]=Teclado Virtual Adaptativo
+GenericName[es]=Teclado Virtual Adaptativo
+GenericName[fr]=Clavier Virtuel Adaptatif
+Comment=Accessible virtual keyboard with offline voice, word suggestions, custom layouts, and Android remote control
+Comment[pt]=Teclado virtual adaptativo e acessível com voz offline, sugestões, layouts personalizáveis e controlo remoto Android
+Comment[es]=Teclado virtual accesible con voz sin conexión, sugerencias, diseños personalizables y control remoto Android
+Comment[fr]=Clavier virtuel accessible avec voix hors ligne, suggestions, dispositions personnalisables et contrôle à distance Android
+Exec=kikoia
+Icon=net.lplogic.Kikoia
+Terminal=false
+Categories=Utility;Accessibility;Education;
+Keywords=keyboard;accessibility;assistive;speech;dictation;teclado;acessibilidade;
+StartupWMClass=Kikoia
